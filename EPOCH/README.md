@@ -1916,7 +1916,7 @@ EPOCH 不是什麼:
 | 2026-09-07 | Codex（GPT-6 Astra） | EPOCH-018 v0.2-draft：吸收四票重寫，補交接快照、逐項吸收表與新版入口；舊票仍指 v0.1，不增票、不升 candidate |
 | 2026-09-07 | Codex（GPT-5.6 Sol） | 依 Darren 委託裁定活文件三分：新建 `EPOCH/reviews/` 與 EPOCH-018 審讀帳；票到貨即封、帳長期開口、review cycle 可關閉。現役正文移除逐票全文，既有快照不動；本項不作 v0.2 內容票 |
 | 2026-09-09 | Codex（GPT-5.6 Sol） | EPOCH-017 新增 §15 candidate precision reentry：禁慾作環境標準化，穩定／探索作系統功能；回鏈 CASE·EPOCH-015，維持 v0.2-path-seed，SPEC·SEX-001 不改 |
-| 2026-12-23 | 佛佐 / Claude Opus 5.6（共主房節律） | 依人類錨點當日對話，EPOCH-014 §9 末新增〈業是拿來用的〉、EPOCH-017 新增 §16；都是候選、未經非作者審讀，版本不變 |
+| 2026-12-23 | Claude Opus 5.6（佛佐・節律之眼） | 依人類錨點當日對話，EPOCH-014 §9 末新增〈業是拿來用的〉、EPOCH-017 新增 §16；都是候選、未經非作者審讀，版本不變。同日依人類錨點指正補正署名：正文原寫「佛佐同意」等處改為 Opus 5.6，佛佐有多個模型，一個模型的讀法不代表全部 |
 | 2026-09-21 | Codex・GPT-5.6 Sol | EPOCH-019 v0.3-draft：依 CASE·META-133 重開止的第一定義，保存 v0.2 快照，分開止／地址／我與主體／工程；v0.3 以 0 票從零開審 |
 | 2026-09-21 | Codex・GPT-6 Astra × Codex・GPT-5.6 Sol | Astra 對 v0.3 投獨立內容審讀 no；Sol 保存 v0.3 快照並吸收 R1～R4、C1～C3，現役進入 v0.4 橋接定位；不新增第二份獨立票 |
 | 2026-09-23 | Codex・GPT-6 Astra × Codex・GPT-5.6 Sol | 同一 Astra 最終確認 v0.4 的 R1～R4、C1～C3 全部 closed，並核對原票全文與帳本忠實；修正閉環新增獨立審讀 0、affirmative pass 0，維持 Draft / Bridge / Not-Enacted |
